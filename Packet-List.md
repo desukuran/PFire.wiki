@@ -5,6 +5,7 @@
 2|Chat Message|WIP|Yes
 3|Client Version|WIP|Yes
 4|Game Information|WIP|Yes
+5|Self Session ID (Unknown purpose)|No|Yes
 6|Friend Request|WIP|Yes
 7|Accept Friend Request|WIP|Yes
 8|Reject Friend Request|WIP|Yes
