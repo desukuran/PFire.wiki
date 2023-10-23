@@ -10,7 +10,7 @@
 7|Accept Friend Request|WIP|Yes
 8|Reject Friend Request|WIP|Yes
 9|Remove Friend Request|WIP|Yes
-10|Set Nickname(?)|No|Yes
+10|Show Nickname(?)|No|Yes
 11|Set Status|No|Yes
 12|User Lookup|WIP|Yes
 13|Keep Alive|Yes|Yes
