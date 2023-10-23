@@ -13,7 +13,7 @@
 10|Set Nickname(?)|No|Yes
 11|Set Status|No|Yes
 12|User Lookup|WIP|Yes
-13|Keep Alive|WIP|Yes
+13|Keep Alive|Yes|Yes
 14|Nickname Change|WIP|Yes
 16|Client Configuration|WIP|Yes
 17|Connection Information|WIP|Yes
@@ -38,7 +38,7 @@
 141|ClientPreferences|WIP|No
 142|AwayStatusInformation|No|No
 143|UserLookupResult|WIP|No
-144|ContactList|No|No
+144|Server PONG Response|Yes|No
 145|ErrorLoggedInElsewhere|No|No
 147|VOIPStatus|No|No
 148|ServerList|WIP|No
