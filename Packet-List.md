@@ -18,7 +18,7 @@
 16|Client Configuration|WIP|Yes
 17|Connection Information|WIP|Yes
 18|Basic Client Info|No|Yes
-25|Start a new chat room|No|Yes
+25|Chat Room|No|Yes
 26|Add Custom Group|No|Yes
 32|Status Change|WIP|Yes
 37|Unknown|???|Yes
