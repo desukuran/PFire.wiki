@@ -44,4 +44,4 @@
 148|ServerList|WIP|No
 149|FriendsServerList|No|No
 150|RecievedServerList|No|No
-351|[Join/Create Chatroom](Packet 351)|WIP|No
+[[351]]|Join/Create Chatroom|WIP|No
