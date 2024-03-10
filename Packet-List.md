@@ -10,19 +10,33 @@
 7|Accept Friend Request|WIP|Yes
 8|Reject Friend Request|WIP|Yes
 9|Remove Friend Request|WIP|Yes
-10|Show Nickname(?)|No|Yes
+10|Change Preferences|No|Yes
 11|Set Status|No|Yes
 12|User Lookup|WIP|Yes
 13|Keep Alive|Yes|Yes
 14|Nickname Change|WIP|Yes
+15|Voice Software Status Change|No|Yes
 16|Client Configuration|WIP|Yes
 17|Connection Information|WIP|Yes
 18|Basic Client Info|No|Yes
+19|Add a favorite server|No|Yes
+20|Remove a favorite server|No|Yes
+21|Request for List of servers - Friend Favorite|No|Yes
+22|Request for List of servers - All|No|Yes
+23|Download to Server|No|Yes
+24|Check again...|No|Yes
 25|Chat Room|No|Yes
 26|Add Custom Group|No|Yes
+27|Remove Custom Group|No|Yes
+28|Rename Custom Group|No|Yes
+29|Add Friend to Custom Group|No|Yes
+30|Remove Friend from Custom Group|No|Yes
+31|Random Statistics|No|Yes
 32|Status Change|WIP|Yes
-37|Unknown|???|Yes
+35|Game Info|No|Yes
 36|Logout|WIP|Yes
+37|Request advanced infoview content for user|No|Yes
+38|Start or Stop Broadcast|No|Yes
 128|Login Challenge|WIP|No
 129|LoginFailure|WIP|No
 130|LoginSuccess    |WIP|No
